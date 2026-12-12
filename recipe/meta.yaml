@@ -3,7 +3,7 @@
 
 package:
   name: r-ratelimitr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 924e71b950828229498e64a93614c71e5a1c16f83cddfa5c084f3f1990aa5f53
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
